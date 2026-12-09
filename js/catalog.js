@@ -1393,6 +1393,7 @@ function renderCartItems() {
                 "0 ₽";
         }
 
+        updateGiftOption(0);
 
         return;
     }
@@ -1469,7 +1470,38 @@ function renderCartItems() {
             total +
             " ₽";
     }
+
+    updateGiftOption(total);
 }
+
+
+function updateGiftOption(total) {
+    var checkbox = document.getElementById("wants-gift");
+    var message = document.getElementById("gift-message");
+
+    if (!checkbox || !message) return;
+
+    var remaining = Math.max(0, 500 - total);
+
+    if (total >= 500) {
+        checkbox.disabled = false;
+        message.textContent = "Подарок доступен! 🎁";
+        message.classList.add("available");
+    } else {
+        checkbox.checked = false;
+        checkbox.disabled = true;
+
+        message.innerHTML =
+        'Добавьте товаров ещё на <strong>' +
+        remaining +
+        ' ₽</strong>, чтобы получить подарок.';
+
+        message.classList.remove("available");
+    }
+}
+
+
+
 
 function openCartModal() {
     renderCartItems();
@@ -1545,6 +1577,16 @@ function checkoutOrder() {
         referralCheckbox && referralCheckbox.checked
     );
 
+    var giftCheckbox = document.getElementById("wants-gift");
+
+    var wantsGift = Boolean(
+        giftCheckbox &&
+        giftCheckbox.checked &&
+        cart.reduce(function(sum, item) {
+            return sum + (Number(item.price) || 0);
+        }, 0) >= 500
+    );
+
     var checkoutBtn = document.getElementById(
         "checkout-btn"
     );
@@ -1564,6 +1606,8 @@ function checkoutOrder() {
         // Покупатель хочет получить ссылку на скидку.
         // Это не влияет на создание самой ссылки.
         wantsReferralLink: wantsReferralLink,
+
+        wantsGift: wantsGift,
 
         items: cart
     };

@@ -193,8 +193,48 @@
 
                     <textarea id="cart-comment" placeholder="Комментарий к заказу (необязательно)" class="cart-input cart-textarea"></textarea>
 
+
+                    
+                    <!-- ПОДАРОК К ЗАКАЗУ -->
+                    <div class="gift-option">
+                    
+                        <label class="gift-checkbox">
+                            <input type="checkbox" id="wants-gift" disabled>
+                            <span>🎁 Хочу получить Новогодний подарок — фирменный брелок</span>
+                        </label>
+                    
+                        <div id="gift-message" class="gift-message">
+                            Добавьте товаров ещё на 500 ₽, чтобы получить подарок.
+                        </div>
+                    
+                        <details class="gift-details">
+                            <summary>
+                                <span>Подробнее об акции</span>
+                                <span class="gift-arrow">⌄</span>
+                            </summary>
+                        
+                            <div class="gift-details-content">
+                                <p>
+                                    При заказе от <strong>500 ₽</strong> ты можешь получить
+                                    небольшой подарок от WAREHOUSE!
+                                </p>
+                            
+                                <p>
+                                    В качестве подарка — <b>фирменный брелок WAREHOUSE
+                                    и небольшой дополнительный сюрприз.</b>
+                                </p>
+                            
+                                <div class="gift-gallery">
+                                    <img src="images/gift-keychain.jpg" alt="Брелок WAREHOUSE">
+                                    <img src="images/gift-keychain-glow.jpg" alt="Брелок в темноте">
+                                    <img src="images/gift-keychain-bag.jpg" alt="Брелок на сумке">
+                                </div>
+                            </div>
+                        </details>
+                    
+                    </div>
+
                     <!-- СКИДКА ЗА ПРИГЛАШЕНИЕ ДРУЗЕЙ -->
-                     
                     <!--до 20%-->
                     <div class="referral-option">
 
@@ -384,7 +424,6 @@
                         </details>
                     
                     </div>-->
-                    
 
                     <!-- ОБМЕН ВЕЩАМИ
                     <div class="exchange-option">
@@ -399,6 +438,8 @@
                         </label>
                     
                     </div>-->
+
+
                     <label class="consent-label">
                         <input type="checkbox" id="personal-data-consent">
                         <span>
