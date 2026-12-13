@@ -1588,3 +1588,212 @@ main {
     font-size: 0.9rem;
     letter-spacing: 0.3px;
 }
+
+
+
+
+.cart-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #282828;
+    background: #151515;
+    color: #fff;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.cart-input:focus {
+    background: rgba(154, 205, 50, 0.08);
+    border: 1px solid rgba(154, 205, 50, 0.45);
+}
+
+/* Компактный блок реферальной скидки */
+
+.referral-option {
+    margin: 0 0 12px;
+    padding: 10px 12px;
+
+    background: #151515;
+    border: 1px solid #282828;
+    border-radius: 8px;
+    transition: border-color 0.2s;
+}
+
+.referral-option:hover {
+    background: rgba(154, 205, 50, 0.08);
+    border: 1px solid rgba(154, 205, 50, 0.45);
+}
+
+
+.referral-title {
+    color: #ddd;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1px;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.referral-description {
+    display: none;
+}
+
+.referral-checkbox {
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: #ccc;
+    gap: 8px;
+}
+
+.referral-checkbox input {
+    width: 15px;
+    height: 15px;
+    accent-color: #9acd32;
+}
+
+.referral-details {
+    margin-top: 7px !important;
+}
+
+.referral-details summary {
+    color: #999;
+    font-size: 0.75rem;
+    padding-top: 6px !important;
+}
+
+.referral-arrow {
+    color: #9acd32;
+}
+
+
+
+
+/* =========================================
+   ПОДАРОК К ЗАКАЗУ
+   ========================================= */
+
+.gift-option {
+    margin: 0 0 14px;
+    padding: 10px 12px;
+    background: rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(154, 205, 50, 0.3);
+    border-radius: 8px;
+}
+
+.gift-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: #ddd;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.45;
+    cursor: pointer;
+}
+
+.gift-checkbox input {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    accent-color: yellowgreen;
+    cursor: pointer;
+}
+
+.gift-checkbox input:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.gift-message {
+    margin: 7px 0 0 25px;
+    color: #aaa;
+    font-size: 0.72rem;
+    line-height: 1.4;
+}
+
+.gift-message.available {
+    color: yellowgreen;
+}
+
+.gift-details {
+    margin-top: 7px;
+}
+
+.gift-details summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #999;
+    font-size: 0.75rem;
+    padding-top: 6px;
+    cursor: pointer;
+}
+
+.gift-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.gift-arrow {
+    color: yellowgreen;
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.gift-details[open] .gift-arrow {
+    transform: rotate(180deg);
+}
+
+.gift-details-content {
+    padding-top: 9px;
+    color: #bbb;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.gift-details-content p {
+    margin: 0 0 7px;
+}
+
+.gift-details-content strong {
+    color: yellowgreen;
+}
+
+.gift-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.gift-gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 7px;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+
+
+.gift-option {
+    background: rgba(154, 205, 50, 0.10);
+    border: 1px solid yellowgreen;
+}
+
+.gift-message {
+    color: #aaa;
+}
+
+.gift-message.available {
+    color: yellowgreen;
+}
+
+.gift-message strong {
+    color: yellowgreen;
+    font-weight: 700;
+}
