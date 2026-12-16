@@ -1481,9 +1481,9 @@ function updateGiftOption(total) {
 
     if (!checkbox || !message) return;
 
-    var remaining = Math.max(0, 500 - total);
+    var remaining = Math.max(0, 400 - total);
 
-    if (total >= 500) {
+    if (total >= 400) {
         checkbox.disabled = false;
         message.textContent = "Подарок доступен! 🎁";
         message.classList.add("available");
@@ -1584,7 +1584,7 @@ function checkoutOrder() {
         giftCheckbox.checked &&
         cart.reduce(function(sum, item) {
             return sum + (Number(item.price) || 0);
-        }, 0) >= 500
+        }, 0) >= 400
     );
 
     var checkoutBtn = document.getElementById(
