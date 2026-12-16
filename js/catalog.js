@@ -119,6 +119,7 @@ document.addEventListener("DOMContentLoaded", function() {
     var accessoryCategories = [
         "accessories",
         "jewelry",
+        "glasses",
         "bags",
         "belts",
         "headwear"
